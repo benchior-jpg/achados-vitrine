@@ -77,8 +77,8 @@ footer { margin-top:14px; border-top:1px solid var(--line); padding-top:14px; fo
 </main>
 
 <script>
-const ACHADOS = [{"codigo": "001", "badge": "#001", "item_id": "EXEMPLO001", "titulo": "EXEMPLO001", "categoria": "geral", "preco_atual": null, "preco_original": null, "desconto_pct": null, "imagem": "", "link_shopee": "", "sub_id": "vit_001_g1", "variante": "g1"}, {"codigo": "002", "badge": "#002", "item_id": "EXEMPLO002", "titulo": "EXEMPLO002", "categoria": "geral", "preco_atual": null, "preco_original": null, "desconto_pct": null, "imagem": "", "link_shopee": "", "sub_id": "vit_002_g1", "variante": "g1"}, {"codigo": "002", "badge": "#002", "item_id": "SHP1371911195_42870296283", "titulo": "SHP1371911195_42870296283", "categoria": "eletronicos", "preco_atual": 79.99, "preco_original": null, "desconto_pct": null, "imagem": "", "link_shopee": "", "sub_id": "vit_002_g1", "variante": "g1"}, {"codigo": "001", "badge": "#001", "item_id": "SHP886937044_20556664825", "titulo": "SHP886937044_20556664825", "categoria": "organizacao", "preco_atual": 76.89, "preco_original": null, "desconto_pct": null, "imagem": "", "link_shopee": "", "sub_id": "vit_001_g1", "variante": "g1"}];
-const CATEGORIAS = ["geral", "eletronicos", "organizacao", "casa_cozinha", "eletronicos_gadgets", "beleza_autocuidado", "organizacao_utilidades", "pet_utilidades"];
+const ACHADOS = [{"codigo": "001", "badge": "#001", "item_id": "SHP886937044_20556664825", "titulo": "Kit Colmeia Organizadora de Gavetas P M G GG Organizaplus", "categoria": "organizacao", "preco_atual": 76.89, "preco_original": null, "desconto_pct": null, "imagem": "assets/itens/001.jpg", "link_shopee": "https://s.shopee.com.br/2Vu0QbYcBx", "sub_id": "vit"}, {"codigo": "002", "badge": "#002", "item_id": "SHP1371911195_42870296283", "titulo": "Ventilador Portatil Mini Refrigeracao Display Digital 10000mAh USB Basike", "categoria": "eletronicos", "preco_atual": 79.99, "preco_original": null, "desconto_pct": null, "imagem": "assets/itens/002.jpg", "link_shopee": "https://s.shopee.com.br/20xjpgaWCs", "sub_id": "vit"}, {"codigo": "003", "badge": "#003", "item_id": "SHP1636434489_58254763741", "titulo": "Mini Processador Eletrico 700ml 300W 4 Laminas Off White", "categoria": "cozinha", "preco_atual": 59.59, "preco_original": null, "desconto_pct": null, "imagem": "assets/itens/003.jpg", "link_shopee": "https://s.shopee.com.br/2BHA1zZsrv", "sub_id": "vit"}, {"codigo": "004", "badge": "#004", "item_id": "SHP373745451_42612303244", "titulo": "Saboneteira Automatica Infravermelho Recarregavel USB-C Onistek Branca", "categoria": "banheiro_gadget", "preco_atual": 69.99, "preco_original": 109.9, "desconto_pct": 36, "imagem": "assets/itens/004.jpg", "link_shopee": "https://s.shopee.com.br/8AYNB1D2h6", "sub_id": "vit"}, {"codigo": "007", "badge": "#007", "item_id": "SHP528292409_12328534455", "titulo": "Luminaria de Mesa Articulada Base e Garra 2 em 1 Preta", "categoria": "iluminacao_mesa", "preco_atual": 69.99, "preco_original": 69.99, "desconto_pct": null, "imagem": "assets/itens/007.jpg", "link_shopee": "https://s.shopee.com.br/3g5xoltpAn", "sub_id": "vit"}];
+const CATEGORIAS = ["organizacao", "eletronicos", "cozinha", "banheiro_gadget", "iluminacao_mesa"];
 let categoriaAtiva = 'todas';
 
 function fmtBRL(v) {
@@ -112,7 +112,9 @@ function renderLista() {
   const q = normBusca(document.getElementById('busca').value).replace(/^#/, '');
   const lista = document.getElementById('lista');
   const vazio = document.getElementById('vazio');
+  const num = /^\d{1,3}$/.test(q) ? Number(q) : null;
   const filtrados = ACHADOS.filter(it => {
+    if (num !== null) return Number(it.codigo) === num;
     if (categoriaAtiva !== 'todas' && it.categoria !== categoriaAtiva) return false;
     if (!q) return true;
     const cod = normBusca(it.codigo);
@@ -202,6 +204,8 @@ function renderLista() {
 }
 
 document.getElementById('busca').addEventListener('input', renderLista);
+const inicial = decodeURIComponent(location.hash.slice(1) || new URLSearchParams(location.search).get('q') || '');
+if (inicial) document.getElementById('busca').value = inicial;
 renderChips();
 renderLista();
 </script>
