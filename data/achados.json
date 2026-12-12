@@ -1,0 +1,73 @@
+{
+  "gerado_em": "2026-12-12T07:30:49",
+  "total": 4,
+  "categorias": [
+    "geral",
+    "eletronicos",
+    "organizacao",
+    "casa_cozinha",
+    "eletronicos_gadgets",
+    "beleza_autocuidado",
+    "organizacao_utilidades",
+    "pet_utilidades"
+  ],
+  "avatar": "assets/avatar.png",
+  "itens": [
+    {
+      "codigo": "001",
+      "badge": "#001",
+      "item_id": "EXEMPLO001",
+      "titulo": "EXEMPLO001",
+      "categoria": "geral",
+      "preco_atual": null,
+      "preco_original": null,
+      "desconto_pct": null,
+      "imagem": "",
+      "link_shopee": "",
+      "sub_id": "vit_001_g1",
+      "variante": "g1"
+    },
+    {
+      "codigo": "002",
+      "badge": "#002",
+      "item_id": "EXEMPLO002",
+      "titulo": "EXEMPLO002",
+      "categoria": "geral",
+      "preco_atual": null,
+      "preco_original": null,
+      "desconto_pct": null,
+      "imagem": "",
+      "link_shopee": "",
+      "sub_id": "vit_002_g1",
+      "variante": "g1"
+    },
+    {
+      "codigo": "002",
+      "badge": "#002",
+      "item_id": "SHP1371911195_42870296283",
+      "titulo": "SHP1371911195_42870296283",
+      "categoria": "eletronicos",
+      "preco_atual": 79.99,
+      "preco_original": null,
+      "desconto_pct": null,
+      "imagem": "",
+      "link_shopee": "",
+      "sub_id": "vit_002_g1",
+      "variante": "g1"
+    },
+    {
+      "codigo": "001",
+      "badge": "#001",
+      "item_id": "SHP886937044_20556664825",
+      "titulo": "SHP886937044_20556664825",
+      "categoria": "organizacao",
+      "preco_atual": 76.89,
+      "preco_original": null,
+      "desconto_pct": null,
+      "imagem": "",
+      "link_shopee": "",
+      "sub_id": "vit_001_g1",
+      "variante": "g1"
+    }
+  ]
+}

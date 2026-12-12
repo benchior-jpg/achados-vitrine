@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Politica de Privacidade — Achados Autonomo</title>
+<style>
+body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:#0b0e14; color:#e6edf3; line-height:1.6; padding:24px 16px; }
+main { max-width:760px; margin:0 auto; background:#141923; border:1px solid #293244; border-radius:14px; padding:24px; }
+h1,h2 { color:#fff; }
+a { color:#ff8a65; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">← Voltar para a Vitrine</a></p>
+  <h1>Politica de Privacidade — Achados Autonomo</h1>
+  <p><strong>Ultima atualizacao:</strong> 2026-12-12</p>
+
+  <h2>1. Escopo e finalidade</h2>
+  <p>O projeto <strong>Achados Autonomo</strong> opera esta vitrine estatica de recomendacoes de produtos e uma ferramenta local de uso exclusivo do proprio criador para preparar e publicar videos curtos na sua propria conta autorizada do TikTok.</p>
+
+  <h2>2. Autenticacao TikTok (Login Kit / OAuth 2.0 PKCE) e Content Posting API</h2>
+  <ul>
+    <li>A autorizacao ocorre diretamente nos servidores oficiais do TikTok via OAuth 2.0 com PKCE (<code>video.upload</code> e <code>video.publish</code>, alem de <code>user.info.basic</code> quando habilitado no aplicativo).</li>
+    <li>Os tokens de acesso e renovacao (<code>access_token</code> e <code>refresh_token</code>) ficam armazenados exclusivamente na maquina local do criador (<code>data/tiktok_tokens.json</code>), fora de repositorios publicos.</li>
+    <li>A ferramenta envia videos apenas apos revisao e aprovacao explicita do criador em painel local (<code>MEDIA_UPLOAD</code> para caixa de entrada ou <code>DIRECT_POST</code> mediante escolha explicita de privacidade, interacoes e consentimento).</li>
+    <li>O aplicativo <strong>nao</strong> coleta, le, raspa ou armazena dados pessoais, videos, comentarios ou tokens de terceiros.</li>
+  </ul>
+
+  <h2>3. Vitrine web e links de afiliado Shopee</h2>
+  <ul>
+    <li>Esta vitrine publica e 100% estatica (HTML/CSS/JS) e nao utiliza cookies de rastreamento proprios nem exige cadastro de visitantes.</li>
+    <li>Os botoes de oferta direcionam para a Shopee com identificador de campanha (<code>sub_id</code>) para atribuicao de comissao de afiliado. A navegacao dentro da Shopee segue a politica de privacidade da propria plataforma.</li>
+  </ul>
+
+  <h2>4. Transparencia de conteudo gerado por IA e publicidade</h2>
+  <p>Os videos produzidos utilizam apresentacao sintetica/gerada por IA e divulgam ofertas com identificacao explicita de <code>#publicidade</code> e marcacao de conteudo gerado por IA (<code>is_aigc</code> / rotulo visivel).</p>
+
+  <h2>5. Revogacao de acesso e contato</h2>
+  <p>O criador pode revogar as permissoes do aplicativo a qualquer momento nas configuracoes de seguranca da conta TikTok e excluir o arquivo local de tokens. Duvidas sobre privacidade podem ser enviadas pelo canal de contato indicado no perfil oficial da vitrine.</p>
+</main>
+</body>
+</html>
